@@ -7,6 +7,9 @@ def difference(a,b):
 def produit(a , b ): 
     return a *b
 
+# il faut tester la fonction
+result = somme(1,4)
+
 
 ## creation d'une cle de signature
 def create_signature_key():
