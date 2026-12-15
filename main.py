@@ -1,2 +1,5 @@
 def somme(a,b):
-  return
+  return a + b
+
+def difference(a,b):
+  return a - b
