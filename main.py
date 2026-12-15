@@ -6,3 +6,6 @@ def difference(a,b):
 
 def produit(a , b ): 
     return a *b
+
+# il faut tester la fonction
+result = somme(1,4)
